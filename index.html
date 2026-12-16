@@ -2157,140 +2157,6 @@
         color: var(--gray);
         text-align: center;
       }
-
-      /* ===== NAVIDAD 2026 (inicio) =====
-         Todo el diseño navideño está en los bloques marcados "NAVIDAD".
-         Para volver al diseño normal en enero: subir index-original.html
-         como index.html (o borrar los bloques NAVIDAD de este archivo). */
-      :root {
-        --xmas-red: #c8323f;
-        --xmas-red-dark: #9c1f2b;
-        --xmas-gold: #f0c75e;
-      }
-      /* Guirnalda de luces bajo el menú */
-      header::after {
-        content: "";
-        position: absolute;
-        left: 0;
-        right: 0;
-        top: 100%;
-        height: 16px;
-        pointer-events: none;
-        background:
-          radial-gradient(circle at 12px 8px, var(--xmas-red) 0 3.5px, transparent 4.5px),
-          radial-gradient(circle at 38px 10px, var(--xmas-gold) 0 3.5px, transparent 4.5px),
-          radial-gradient(circle at 64px 8px, #8fe0bb 0 3.5px, transparent 4.5px),
-          radial-gradient(circle at 90px 10px, #f6f1e7 0 3.5px, transparent 4.5px),
-          linear-gradient(rgba(23, 60, 44, 0.55), rgba(23, 60, 44, 0.55));
-        background-size: 102px 16px, 102px 16px, 102px 16px, 102px 16px, 100% 1.5px;
-        background-repeat: repeat-x, repeat-x, repeat-x, repeat-x, no-repeat;
-        filter: drop-shadow(0 0 3px rgba(240, 199, 94, 0.55));
-        animation: xmas-twinkle 2.6s ease-in-out infinite alternate;
-        z-index: 1;
-      }
-      @keyframes xmas-twinkle {
-        from {
-          opacity: 0.6;
-        }
-        to {
-          opacity: 1;
-        }
-      }
-      /* Portada */
-      .hero.xmas {
-        background: var(--green-deep);
-        color: var(--offwhite);
-      }
-      .hero.xmas::before {
-        background: radial-gradient(
-          circle at 40% 40%,
-          rgba(200, 50, 63, 0.38),
-          rgba(200, 50, 63, 0) 70%
-        );
-      }
-      .hero.xmas .wrap {
-        position: relative;
-        z-index: 1;
-      }
-      .hero.xmas .eyebrow {
-        color: var(--xmas-gold);
-      }
-      .hero.xmas .eyebrow .dot {
-        background: var(--xmas-red);
-        box-shadow: 0 0 0 3px rgba(200, 50, 63, 0.35);
-      }
-      .hero.xmas h1 {
-        color: #fff;
-      }
-      .hero.xmas h1 em {
-        color: var(--xmas-gold);
-      }
-      .hero.xmas .hero-sub {
-        border-top-color: rgba(255, 255, 255, 0.18);
-      }
-      .hero.xmas .hero-sub p {
-        color: rgba(243, 240, 233, 0.8);
-      }
-      .hero.xmas .btn:not(.btn-outline),
-      .cta.xmas .btn:not(.btn-outline) {
-        background: var(--xmas-red);
-        color: #fff;
-      }
-      .hero.xmas .btn:not(.btn-outline):hover,
-      .cta.xmas .btn:not(.btn-outline):hover {
-        background: var(--xmas-red-dark);
-      }
-      .xmas-snow {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        pointer-events: none;
-        z-index: 0;
-      }
-      /* Franja de tienda: rojo con borde de bastón navideño */
-      .strip {
-        background: var(--xmas-red-dark);
-        position: relative;
-        padding-top: 23px;
-      }
-      .strip::before {
-        content: "";
-        position: absolute;
-        left: 0;
-        right: 0;
-        top: 0;
-        height: 6px;
-        background: repeating-linear-gradient(
-          135deg,
-          #f6f1e7 0 9px,
-          var(--xmas-red) 9px 18px
-        );
-      }
-      .strip span::before,
-      .strip .strip-link::before {
-        background: var(--xmas-gold);
-      }
-      /* Cierre de página */
-      .cta.xmas::before {
-        background: radial-gradient(
-          circle,
-          rgba(200, 50, 63, 0.32),
-          rgba(200, 50, 63, 0) 70%
-        );
-      }
-      .cta.xmas .eyebrow {
-        color: var(--xmas-gold);
-      }
-      .cta.xmas .eyebrow .dot {
-        background: var(--xmas-red);
-      }
-      @media (prefers-reduced-motion: reduce) {
-        header::after {
-          animation: none;
-        }
-      }
-      /* ===== NAVIDAD 2026 (fin) ===== */
     </style>
   </head>
   <body>
@@ -2460,21 +2326,17 @@
     </div>
 
     <main id="main-content">
-      <section class="hero xmas on-dark">
-        <!-- NAVIDAD: nieve (borrar esta línea al volver al diseño normal) -->
-        <canvas class="xmas-snow" aria-hidden="true"></canvas>
+      <section class="hero">
         <div class="wrap">
           <div class="eyebrow reveal">
-            <span class="dot"></span>Navidad 2026 · Ropa de hombre<!-- NAVIDAD (original): Dtup · Ropa de hombre -->
+            <span class="dot"></span>Dtup · Ropa de hombre
           </div>
-          <!-- NAVIDAD (original): <h1 class="reveal">Piezas que se<br />notan <em>de lejos.</em></h1> -->
-          <h1 class="reveal">En estas navidades<br />se regala <em>Dtup.</em></h1>
+          <h1 class="reveal">Piezas que se<br />notan <em>de lejos.</em></h1>
           <div class="hero-sub reveal">
             <p>
-              <!-- NAVIDAD (original): Franelas, pantalones y hoodies pensados para el día a día, con corte y caída que no pasan desapercibidos. Catálogo actualizado y tienda física en Maracaibo. -->
-              Franelas, pantalones y hoodies para regalar estas fiestas, con
-              corte y caída que no pasan desapercibidos. Catálogo actualizado,
-              tienda física en Maracaibo y envíos a nivel nacional.
+              Franelas, pantalones y hoodies pensados para el día a día, con
+              corte y caída que no pasan desapercibidos. Catálogo actualizado y
+              tienda física en Maracaibo.
             </p>
             <div class="hero-actions">
               <a class="btn" href="#franelas">Ver catálogo</a>
@@ -2630,13 +2492,12 @@
         </div>
       </section>
 
-      <section class="cta xmas on-dark">
+      <section class="cta on-dark">
         <div class="wrap">
           <div class="eyebrow">
             <span class="dot"></span>Envíos a nivel nacional
           </div>
-          <!-- NAVIDAD (original): <h2 class="reveal">¿Buscas tu próxima pieza favorita?</h2> -->
-          <h2 class="reveal">Esta Navidad regala algo que se note de lejos.</h2>
+          <h2 class="reveal">¿Buscas tu próxima pieza favorita?</h2>
           <div class="cta-actions reveal">
             <a
               class="btn"
@@ -3239,8 +3100,17 @@
             {
               name: "Performance Tee Cream GODSBRAND",
               price: 75,
-              sizes: [{ size: "M", available: true }],
+              sizes: [
+                { size: "S", available: true },
+                { size: "M", available: true },
+              ],
               images: ["images/p34-front.jpg", "images/p34-back.jpg"],
+            },
+            {
+              name: "Bottle Cap Tee Black GODSBRAND",
+              price: 75,
+              sizes: [{ size: "S", available: true }],
+              images: ["images/p35-front.jpg", "images/p35-back.jpg"],
             },
             {
               badge: "Nuevo",
@@ -3251,17 +3121,6 @@
                 { size: "S", available: true },
               ],
               images: [
-                "images/p35-1.jpg",
-                "images/p35-2.jpg",
-                "images/p35-3.jpg",
-              ],
-            },
-            {
-              badge: "Nuevo",
-              name: "Franela con motivo estampado loose fit H&M",
-              price: 32,
-              sizes: [{ size: "S", available: true }],
-              images: [
                 "images/p36-1.jpg",
                 "images/p36-2.jpg",
                 "images/p36-3.jpg",
@@ -3269,9 +3128,9 @@
             },
             {
               badge: "Nuevo",
-              name: "Franela estampada relaxed fit H&M",
+              name: "Franela con motivo estampado loose fit H&M",
               price: 32,
-              sizes: [{ size: "M", available: true }],
+              sizes: [{ size: "S", available: true }],
               images: [
                 "images/p37-1.jpg",
                 "images/p37-2.jpg",
@@ -3282,8 +3141,19 @@
               badge: "Nuevo",
               name: "Franela estampada relaxed fit H&M",
               price: 32,
+              sizes: [{ size: "M", available: true }],
+              images: [
+                "images/p38-1.jpg",
+                "images/p38-2.jpg",
+                "images/p38-3.jpg",
+              ],
+            },
+            {
+              badge: "Nuevo",
+              name: "Franela estampada relaxed fit H&M",
+              price: 32,
               sizes: [{ size: "S", available: true }],
-              images: ["images/p38-front.jpg", "images/p38-back.jpg"],
+              images: ["images/p39-front.jpg", "images/p39-back.jpg"],
             },
             {
               badge: "Nuevo",
@@ -3294,9 +3164,9 @@
                 { size: "M", available: true },
               ],
               images: [
-                "images/p39-1.jpg",
-                "images/p39-2.jpg",
-                "images/p39-3.jpg",
+                "images/p40-1.jpg",
+                "images/p40-2.jpg",
+                "images/p40-3.jpg",
               ],
             },
             {
@@ -3304,7 +3174,7 @@
               name: "Franelas regular fit H&M (precio c/u)",
               price: 25,
               sizes: [{ size: "S", available: true }],
-              images: ["images/p40-front.jpg"],
+              images: ["images/p41-front.jpg"],
             },
             {
               badge: "Nuevo",
@@ -3314,7 +3184,7 @@
                 { size: "S", available: true },
                 { size: "M", available: true },
               ],
-              images: ["images/p41-front.jpg", "images/p41-back.jpg"],
+              images: ["images/p42-front.jpg", "images/p42-back.jpg"],
             },
             {
               badge: "Nuevo",
@@ -3324,14 +3194,14 @@
                 { size: "S", available: true },
                 { size: "M", available: true },
               ],
-              images: ["images/p42-front.jpg", "images/p42-back.jpg"],
+              images: ["images/p43-front.jpg", "images/p43-back.jpg"],
             },
             {
               badge: "Nuevo",
               name: "Franela STWD estrella roja",
               price: 38,
               sizes: [{ size: "S", available: true }],
-              images: ["images/p43-front.jpg", "images/p43-back.jpg"],
+              images: ["images/p44-front.jpg", "images/p44-back.jpg"],
             },
             {
               badge: "Nuevo",
@@ -3342,14 +3212,14 @@
                 { size: "M", available: true },
                 { size: "L", available: true },
               ],
-              images: ["images/p44-front.jpg", "images/p44-back.jpg"],
+              images: ["images/p45-front.jpg", "images/p45-back.jpg"],
             },
             {
               badge: "Nuevo",
               name: "Franela gráfico West Palm P&B",
               price: 38,
               sizes: [{ size: "S", available: true }],
-              images: ["images/p45-front.jpg", "images/p45-back.jpg"],
+              images: ["images/p46-front.jpg", "images/p46-back.jpg"],
             },
             {
               badge: "Nuevo",
@@ -3359,14 +3229,14 @@
                 { size: "S", available: true },
                 { size: "M", available: true },
               ],
-              images: ["images/p46-front.jpg", "images/p46-back.jpg"],
+              images: ["images/p47-front.jpg", "images/p47-back.jpg"],
             },
             {
               badge: "Nuevo",
               name: "Franela relaxed fit vaso gráfico P&B",
               price: 38,
               sizes: [{ size: "L", available: true }],
-              images: ["images/p47-front.jpg"],
+              images: ["images/p48-front.jpg"],
             },
             {
               badge: "Nuevo",
@@ -3377,7 +3247,7 @@
                 { size: "M", available: true },
                 { size: "L", available: true },
               ],
-              images: ["images/p48-front.jpg", "images/p48-back.jpg"],
+              images: ["images/p49-front.jpg", "images/p49-back.jpg"],
             },
           ],
         },
@@ -3390,17 +3260,11 @@
               price: 60,
               sizes: [{ size: "M", available: true }],
               images: [
-                "images/p49-1.jpg",
-                "images/p49-2.jpg",
-                "images/p49-3.jpg",
-                "images/p49-4.jpg",
+                "images/p50-1.jpg",
+                "images/p50-2.jpg",
+                "images/p50-3.jpg",
+                "images/p50-4.jpg",
               ],
-            },
-            {
-              name: "Polo regular fit Knit ZARA",
-              price: 45,
-              sizes: [{ size: "L", available: true }],
-              images: ["images/p50-front.jpg"],
             },
             {
               name: "Polo regular fit Knit ZARA",
@@ -3409,16 +3273,22 @@
               images: ["images/p51-front.jpg"],
             },
             {
+              name: "Polo regular fit Knit ZARA",
+              price: 45,
+              sizes: [{ size: "L", available: true }],
+              images: ["images/p52-front.jpg"],
+            },
+            {
               name: "Polo Slim fit H&M",
               price: 15,
               sizes: [{ size: "M", available: true }],
-              images: ["images/p52-front.jpg"],
+              images: ["images/p53-front.jpg"],
             },
             {
               name: "Polo estructura ZARA",
               price: 45,
               sizes: [{ size: "L", available: true }],
-              images: ["images/p53-front.jpg"],
+              images: ["images/p54-front.jpg"],
             },
           ],
         },
@@ -3430,23 +3300,17 @@
               name: "Camisa regular fit con rayas Massimo Dutti",
               price: 70,
               sizes: [{ size: "S", available: true }],
-              images: ["images/p54-front.jpg", "images/p54-back.jpg"],
+              images: ["images/p55-front.jpg", "images/p55-back.jpg"],
             },
             {
               name: "Camisa con lino P&B",
               price: 50,
               sizes: [{ size: "S", available: true }],
-              images: ["images/p55-front.jpg", "images/p55-back.jpg"],
+              images: ["images/p56-front.jpg", "images/p56-back.jpg"],
             },
             {
               name: "Camisa Lino-Algodón Zara",
               price: 50,
-              sizes: [{ size: "L", available: true }],
-              images: ["images/p56-front.jpg"],
-            },
-            {
-              name: "Camisa LEFTIES",
-              price: 30,
               sizes: [{ size: "L", available: true }],
               images: ["images/p57-front.jpg"],
             },
@@ -3457,10 +3321,16 @@
               images: ["images/p58-front.jpg"],
             },
             {
-              name: "Camisa de Lino Lefties",
+              name: "Camisa LEFTIES",
               price: 30,
               sizes: [{ size: "L", available: true }],
               images: ["images/p59-front.jpg"],
+            },
+            {
+              name: "Camisa de Lino Lefties",
+              price: 30,
+              sizes: [{ size: "L", available: true }],
+              images: ["images/p60-front.jpg"],
             },
           ],
         },
@@ -3472,7 +3342,7 @@
               name: "Hoodie con motivo y capucha relaxed fit H&M",
               price: 25,
               sizes: [{ size: "S", available: true }],
-              images: ["images/p60-front.jpg", "images/p60-back.jpg"],
+              images: ["images/p61-front.jpg", "images/p61-back.jpg"],
             },
             {
               name: "Sudadera básica P&B",
@@ -3481,7 +3351,7 @@
                 { size: "S", available: true },
                 { size: "M", available: true },
               ],
-              images: ["images/p61-front.jpg"],
+              images: ["images/p62-front.jpg"],
             },
             {
               name: "Chaqueta efecto ante P&B",
@@ -3490,31 +3360,31 @@
                 { size: "M", available: true },
                 { size: "L", available: true },
               ],
-              images: ["images/p62-front.jpg", "images/p62-back.jpg"],
+              images: ["images/p63-front.jpg", "images/p63-back.jpg"],
             },
             {
               name: "Hoodie gráfico P&B",
               price: 50,
               sizes: [{ size: "L", available: true }],
-              images: ["images/p63-front.jpg", "images/p63-back.jpg"],
+              images: ["images/p64-front.jpg", "images/p64-back.jpg"],
             },
             {
               name: "Chaqueta bomber técnica ZARA",
               price: 60,
               sizes: [{ size: "XL", available: true }],
-              images: ["images/p64-front.jpg", "images/p64-back.jpg"],
+              images: ["images/p65-front.jpg", "images/p65-back.jpg"],
             },
             {
               name: "Hoodie con estampado regular fit H&M",
               price: 40,
               sizes: [{ size: "L", available: true }],
-              images: ["images/p65-front.jpg", "images/p65-back.jpg"],
+              images: ["images/p66-front.jpg", "images/p66-back.jpg"],
             },
             {
               name: "Billiard Hoodie White GODSBRAND",
               price: 75,
               sizes: [{ size: "S", available: true }],
-              images: ["images/p66-front.jpg", "images/p66-back.jpg"],
+              images: ["images/p67-front.jpg", "images/p67-back.jpg"],
             },
             {
               badge: "Nuevo",
@@ -3525,7 +3395,7 @@
                 { size: "M", available: true },
                 { size: "L", available: true },
               ],
-              images: ["images/p67-front.jpg"],
+              images: ["images/p68-front.jpg"],
             },
           ],
         },
@@ -3537,7 +3407,7 @@
               name: "Pantalón jogger con lino P&B",
               price: 50,
               sizes: [{ size: "M", available: true }],
-              images: ["images/p68-front.jpg"],
+              images: ["images/p69-front.jpg"],
             },
             {
               name: "Pantalón jogger cargo P&B",
@@ -3546,19 +3416,19 @@
                 { size: "S", available: true },
                 { size: "M", available: true },
               ],
-              images: ["images/p69-front.jpg"],
+              images: ["images/p70-front.jpg"],
             },
             {
               name: "Pantalón jogger estructura P&B",
               price: 30,
               sizes: [{ size: "XL", available: true }],
-              images: ["images/p70-front.jpg"],
+              images: ["images/p71-front.jpg"],
             },
             {
               name: "Pantalón jogger loose fit P&B",
               price: 40,
               sizes: [{ size: "L", available: true }],
-              images: ["images/p71-front.jpg"],
+              images: ["images/p72-front.jpg"],
             },
             {
               name: "Pantalón jogger cargo P&B",
@@ -3567,7 +3437,7 @@
                 { size: "M", available: true },
                 { size: "L", available: true },
               ],
-              images: ["images/p72-front.jpg"],
+              images: ["images/p73-front.jpg"],
             },
             {
               name: "Pantalón jogger deportivo ZARA",
@@ -3576,7 +3446,7 @@
                 { size: "S", available: true },
                 { size: "L", available: true },
               ],
-              images: ["images/p73-front.jpg"],
+              images: ["images/p74-front.jpg"],
             },
             {
               badge: "Nuevo",
@@ -3586,7 +3456,7 @@
                 { size: "M", available: true },
                 { size: "L", available: true },
               ],
-              images: ["images/p74-front.jpg"],
+              images: ["images/p75-front.jpg"],
             },
           ],
         },
@@ -3598,7 +3468,7 @@
               name: "Short corto de entrenamiento ZARA",
               price: 50,
               sizes: [{ size: "M", available: true }],
-              images: ["images/p75-front.jpg", "images/p75-back.jpg"],
+              images: ["images/p76-front.jpg", "images/p76-back.jpg"],
             },
             {
               name: "Short corto de entrenamiento ZARA",
@@ -3608,7 +3478,7 @@
                 { size: "M", available: true },
                 { size: "L", available: true },
               ],
-              images: ["images/p76-front.jpg", "images/p76-back.jpg"],
+              images: ["images/p77-front.jpg", "images/p77-back.jpg"],
             },
           ],
         },
@@ -4792,69 +4662,6 @@
       });
 
       openFromHash();
-    </script>
-    <!-- NAVIDAD: nieve en la portada (borrar este bloque al volver al diseño normal) -->
-    <script>
-      (function () {
-        var canvas = document.querySelector(".xmas-snow");
-        if (!canvas) return;
-        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-          canvas.style.display = "none";
-          return;
-        }
-        var ctx = canvas.getContext("2d");
-        var flakes = [];
-        var w = 0,
-          h = 0,
-          running = true,
-          visible = true;
-        function size() {
-          var r = canvas.getBoundingClientRect();
-          var dpr = Math.min(window.devicePixelRatio || 1, 2);
-          w = r.width;
-          h = r.height;
-          canvas.width = w * dpr;
-          canvas.height = h * dpr;
-          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-          var n = w < 600 ? 38 : 80;
-          while (flakes.length < n) flakes.push(make(true));
-          flakes.length = n;
-        }
-        function make(anywhere) {
-          return {
-            x: Math.random() * (w || 800),
-            y: anywhere ? Math.random() * (h || 600) : -10,
-            r: 1 + Math.random() * 2.4,
-            v: 0.35 + Math.random() * 0.9,
-            d: Math.random() * Math.PI * 2,
-          };
-        }
-        function tick() {
-          if (running && visible) {
-            ctx.clearRect(0, 0, w, h);
-            ctx.fillStyle = "rgba(255,255,255,0.85)";
-            for (var i = 0; i < flakes.length; i++) {
-              var f = flakes[i];
-              f.d += 0.012;
-              f.y += f.v;
-              f.x += Math.sin(f.d) * 0.4;
-              if (f.y > h + 6) flakes[i] = make(false);
-              ctx.beginPath();
-              ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-              ctx.fill();
-            }
-          }
-          requestAnimationFrame(tick);
-        }
-        size();
-        window.addEventListener("resize", size);
-        if ("IntersectionObserver" in window) {
-          new IntersectionObserver(function (e) {
-            visible = e[0].isIntersecting;
-          }).observe(canvas);
-        }
-        requestAnimationFrame(tick);
-      })();
     </script>
   </body>
 </html>
